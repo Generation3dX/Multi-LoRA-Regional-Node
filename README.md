@@ -1,5 +1,7 @@
 # Multi LoRA Regional Node
 
+[![MiniMax H3 nodes walkthrough](https://img.youtube.com/vi/xtxL8zZrt8Q/maxresdefault.jpg)](https://youtu.be/xtxL8zZrt8Q)
+
 ComfyUI nodes that apply several character LoRAs to **MOSS-Image** or **Krea 2**, each confined to its own bounding box.
 
 Each LoRA's contribution is added at forward time and multiplied by a mask built from its box. Outside the box the mask is 0. Model weights are never patched, so bf16, fp8 and int8 checkpoints behave the same.
