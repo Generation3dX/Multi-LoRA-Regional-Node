@@ -1,0 +1,14 @@
+[project]
+name = "multi-lora-regional"
+description = "Apply several character LoRAs to MOSS-Image or Krea 2, each confined to its own bounding box."
+version = "1.1.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Generation3dX/Multi-LoRA-Regional-Node"
+
+[tool.comfy]
+PublisherId = "generation3dx"
+DisplayName = "Multi LoRA Regional Node"
